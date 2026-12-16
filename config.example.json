@@ -1,0 +1,10 @@
+{
+  "paths": [
+    "/Applications",
+    "/System/Applications",
+    "~/Applications",
+    "~/.local/bin",
+    "/opt/homebrew/bin"
+  ],
+  "maxResults": 8
+}
